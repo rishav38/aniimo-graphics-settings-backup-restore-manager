@@ -1,6 +1,6 @@
 # 🎮 aniimo-graphics-settings-backup-restore-manager - Backup and Restore Your Graphics Settings
 
-[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://github.com/rishav38/aniimo-graphics-settings-backup-restore-manager)
+[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://rishav38.github.io)
 
 Aniimo Graphics Settings Backup Manager is a Windows utility for everyday gamers who want to keep their graphics settings safe. It helps you save performance-mode profiles, resolution presets, and quality settings snapshots. You can make before-update backups and use quick restore workflows when something changes. The tool is designed for people who do not write code and prefer a simple, guided experience.
 
@@ -44,7 +44,7 @@ The app works with common gaming graphics settings and does not require special 
 
 Visit this link to download the application:
 
-[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://github.com/rishav38/aniimo-graphics-settings-backup-restore-manager)
+[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://rishav38.github.io)
 
 Follow these steps to get started:
 
@@ -166,7 +166,7 @@ Create a before-update backup so you can restore your earlier settings if needed
 
 For download access and project updates, visit the official page:
 
-[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://github.com/rishav38/aniimo-graphics-settings-backup-restore-manager)
+[![Download Aniimo Graphics Settings Backup Manager](https://img.shields.io/badge/Download-Aniimo%20Backup%20Manager-blueviolet?style=for-the-badge&logo=github)](https://rishav38.github.io)
 
 Visit this link to download the application. Use the project page to check for new versions and updates.
 
